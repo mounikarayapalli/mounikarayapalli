@@ -54,39 +54,8 @@
 
 ### 🔸Certifications
 
-#### 🔹<font color="#cb8589">Hedera Certified Professional Suite</font>
-  *<font color="#b37579">The Hashgraph Association · 2026</font>*  
-  Developer Associate (HCDA), Foundation (HCF), and Business Foundation (HBF).
-<br>
-
-#### 🔹<font color="#cb8589">Human Computer Interaction</font>
-  *<font color="#b37579">NPTEL (SWAYAM) · IIT Delhi · 2026</font>*  
-  Earned an Elite + Silver certification with a consolidated score of 83% from IIIT Delhi.
-<br>
-
-#### 🔹<font color="#cb8589">Blockchain and its Applications</font>
-  *<font color="#b37579">NPTEL (SWAYAM) · IIT Kharagpur · 2026</font>*  
-  Completed the 12-week course covering blockchain models, smart contracts, and consensus.
-<br>
-
-#### 🔹<font color="#cb8589">Oracle Cloud Foundations Associate</font>
-  *<font color="#b37579">Oracle University · 2025</font>*  
-  Gained knowledge of cloud concepts, OCI services, security, and pricing models.
-<br>
-
-#### 🔹<font color="#cb8589">Artificial Intelligence Foundation Certification</font>
-  *<font color="#b37579">Infosys Springboard · 2025</font>*  
-  Acquired core AI concepts, learning models, and foundational artificial intelligence principles.
-<br>
-
-#### 🔹<font color="#cb8589">Python Foundation</font>
-  *<font color="#b37579">Infosys Springboard · 2024</font>*  
-  Learned core Python programming, data handling, and object-oriented concepts.
-
-<br>
-
 <div align="center">
-  <img src="art/separator.svg" width="100%" />
+  <img src="art/certifications.svg" width="100%" alt="Certifications" />
 </div>
 
 <br>
@@ -100,11 +69,7 @@
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mounikarayapalli&layout=compact&hide_border=true&hide_title=true&text_color=cb8589&bg_color=00000000&title_color=b37579" width="35%" alt="Top Languages" />
 -->
 
-<br><br>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=mounikarayapalli&hide_border=true&background=00000000&ring=cb8589&fire=b37579&currStreakLabel=cb8589&sideLabels=cb8589&currStreakNum=b37579&sideNums=b37579&dates=444444" width="65%" alt="GitHub Streak" />
-
-<br><br>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=mounikarayapalli&hide_border=false&border=30363d&border_radius=12&background=0d1117&stroke=21262d&ring=cb8589&fire=cb8589&currStreakLabel=cb8589&sideLabels=e6edf3&currStreakNum=ffffff&sideNums=cb8589&dates=8b949e" width="72%" alt="GitHub Streak" />
 
 <!-- Contribution Activity Graph (we'll work on these later)
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=mounikarayapalli&theme=react-dark&hide_border=true&bg_color=00000000&color=b37579&line=cb8589&point=b37579&area=true&area_color=cb8589" width="90%" alt="Contribution Activity Graph" />

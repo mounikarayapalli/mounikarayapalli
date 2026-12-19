@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="474" viewBox="0 0 850 474">
+  <style>
+    .row-divider {
+      stroke: #21262d;
+      stroke-width: 1;
+    }
+    .cert-title {
+      font-family: 'Space Mono', 'Segoe UI', monospace;
+      font-size: 15px;
+      font-weight: bold;
+      fill: #ffffff;
+    }
+    .cert-issuer {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      fill: #cb8589;
+    }
+    .cert-detail {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-size: 13.5px;
+      fill: #a5b0bd;
+    }
+    .cert-year {
+      font-family: 'Space Mono', monospace;
+      font-size: 16px;
+      font-weight: bold;
+      fill: #cb8589;
+      opacity: 0.9;
+    }
+    .seal-ring {
+      fill: #cb8589;
+      fill-opacity: 0.1;
+      stroke: #cb8589;
+      stroke-width: 1.4;
+    }
+  </style>
+
+  <!-- ==================== ROW 1: Hedera ==================== -->
+  <g transform="translate(8, 8)">
+    <!-- Ribbon Seal Icon -->
+    <circle cx="24" cy="28" r="18" class="seal-ring" />
+    <path fill="none" stroke="#cb8589" stroke-width="1.8" stroke-linecap="round" d="M18 22v12m12-12v12m-12-8h12m-12 4h12" />
+
+    <text x="60" y="21" class="cert-title">Hedera Certified Professional Suite</text>
+    <text x="60" y="40" class="cert-issuer">The Hashgraph Association</text>
+    <text x="60" y="59" class="cert-detail">Developer Associate (HCDA), Foundation (HCF), and Business Foundation (HBF).</text>
+
+    <text x="826" y="34" text-anchor="end" class="cert-year">2026</text>
+    <line x1="8" y1="73" x2="826" y2="73" class="row-divider" />
+  </g>
+
+  <!-- ==================== ROW 2: Human Computer Interaction ==================== -->
+  <g transform="translate(8, 86)">
+    <!-- Medal Seal Icon -->
+    <circle cx="24" cy="28" r="18" class="seal-ring" />
+    <circle cx="24" cy="24" r="6.5" fill="none" stroke="#cb8589" stroke-width="1.8" />
+    <path fill="none" stroke="#cb8589" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M20 29.5l-1.5 7 5.5-2.5 5.5 2.5-1.5-7" />
+
+    <text x="60" y="21" class="cert-title">Human Computer Interaction</text>
+    <text x="60" y="40" class="cert-issuer">NPTEL (SWAYAM) · IIT Delhi</text>
+    <text x="60" y="59" class="cert-detail">Earned an Elite + Silver certification with a consolidated score of 83% from IIIT Delhi.</text>
+
+    <text x="826" y="34" text-anchor="end" class="cert-year">2026</text>
+    <line x1="8" y1="73" x2="826" y2="73" class="row-divider" />
+  </g>
+
+  <!-- ==================== ROW 3: Blockchain and its Applications ==================== -->
+  <g transform="translate(8, 164)">
+    <!-- Cube / Chain Seal Icon -->
+    <circle cx="24" cy="28" r="18" class="seal-ring" />
+    <path fill="none" stroke="#cb8589" stroke-width="1.7" stroke-linejoin="round" d="M24 17l9 5v10l-9 5-9-5V22l9-5zm0 0v10m9-5l-9 5-9-5" />
+
+    <text x="60" y="21" class="cert-title">Blockchain and its Applications</text>
+    <text x="60" y="40" class="cert-issuer">NPTEL (SWAYAM) · IIT Kharagpur</text>
+    <text x="60" y="59" class="cert-detail">Completed the 12-week course covering blockchain models, smart contracts, and consensus.</text>
+
+    <text x="826" y="34" text-anchor="end" class="cert-year">2026</text>
+    <line x1="8" y1="73" x2="826" y2="73" class="row-divider" />
+  </g>
+
+  <!-- ==================== ROW 4: Oracle Cloud Foundations Associate ==================== -->
+  <g transform="translate(8, 242)">
+    <!-- Cloud Seal Icon -->
+    <circle cx="24" cy="28" r="18" class="seal-ring" />
+    <path fill="none" stroke="#cb8589" stroke-width="1.8" stroke-linecap="round" d="M17.5 32h13a3.5 3.5 0 00.5-6.9 4.8 4.8 0 00-9.2-1.1 3.3 3.3 0 00-4.3 8z" />
+
+    <text x="60" y="21" class="cert-title">Oracle Cloud Foundations Associate</text>
+    <text x="60" y="40" class="cert-issuer">Oracle University</text>
+    <text x="60" y="59" class="cert-detail">Gained knowledge of cloud concepts, OCI services, security, and pricing models.</text>
+
+    <text x="826" y="34" text-anchor="end" class="cert-year">2025</text>
+    <line x1="8" y1="73" x2="826" y2="73" class="row-divider" />
+  </g>
+
+  <!-- ==================== ROW 5: Artificial Intelligence Foundation ==================== -->
+  <g transform="translate(8, 320)">
+    <!-- AI Spark Seal Icon -->
+    <circle cx="24" cy="28" r="18" class="seal-ring" />
+    <path fill="#cb8589" d="M24 18l1.8 5.2L31 25l-5.2 1.8L24 32l-1.8-5.2L17 25l5.2-1.8z" />
+
+    <text x="60" y="21" class="cert-title">Artificial Intelligence Foundation Certification</text>
+    <text x="60" y="40" class="cert-issuer">Infosys Springboard</text>
+    <text x="60" y="59" class="cert-detail">Acquired core AI concepts, learning models, and foundational artificial intelligence principles.</text>
+
+    <text x="826" y="34" text-anchor="end" class="cert-year">2025</text>
+    <line x1="8" y1="73" x2="826" y2="73" class="row-divider" />
+  </g>
+
+  <!-- ==================== ROW 6: Python Foundation ==================== -->
+  <g transform="translate(8, 398)">
+    <!-- Code Check Seal Icon -->
+    <circle cx="24" cy="28" r="18" class="seal-ring" />
+    <path fill="none" stroke="#cb8589" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M19 28l3.5 3.5 7-7" />
+
+    <text x="60" y="21" class="cert-title">Python Foundation</text>
+    <text x="60" y="40" class="cert-issuer">Infosys Springboard</text>
+    <text x="60" y="59" class="cert-detail">Learned core Python programming, data handling, and object-oriented concepts.</text>
+
+    <text x="826" y="34" text-anchor="end" class="cert-year">2024</text>
+  </g>
+</svg>
