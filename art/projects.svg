@@ -1,0 +1,244 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="388" viewBox="0 0 850 388">
+  <defs>
+    <!-- Shifting Gradient for left accent bar -->
+    <linearGradient id="bar-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#cb8589">
+        <animate attributeName="stop-color" values="#cb8589;#b37579;#ffffff;#cb8589" dur="6s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#b37579">
+        <animate attributeName="stop-color" values="#b37579;#ffffff;#cb8589;#b37579" dur="6s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#cb8589">
+        <animate attributeName="stop-color" values="#cb8589;#b37579;#ffffff;#cb8589" dur="6s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <!-- Pink Glow Filter -->
+    <filter id="pink-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="0" stdDeviation="2" flood-color="#cb8589" flood-opacity="0.75" />
+    </filter>
+  </defs>
+
+  <style>
+    .project-card {
+      transition: all 0.3s ease;
+    }
+    .card-box {
+      fill: #11161d;
+      stroke: #21262d;
+      stroke-width: 1;
+      rx: 10;
+      transition: stroke 0.3s ease, fill 0.3s ease;
+    }
+    .project-card:hover .card-box {
+      stroke: #cb8589;
+      fill: #141923;
+    }
+    .icon-box {
+      fill: #161b22;
+      stroke: #30363d;
+      stroke-width: 1;
+      rx: 10;
+    }
+    .project-title {
+      font-family: 'Space Mono', 'Segoe UI', monospace;
+      font-size: 16px;
+      font-weight: bold;
+      fill: #ffffff;
+      transition: fill 0.25s ease;
+    }
+    .project-card:hover .project-title {
+      fill: #cb8589;
+    }
+    .project-desc {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-size: 13px;
+      fill: #8b949e;
+      line-height: 1.4;
+    }
+    .featured-pill {
+      fill: #cb8589;
+      fill-opacity: 0.12;
+      stroke: #cb8589;
+      stroke-width: 1;
+      rx: 11;
+    }
+    .featured-text {
+      font-family: 'Space Mono', 'Segoe UI', monospace;
+      font-size: 10px;
+      font-weight: bold;
+      fill: #cb8589;
+      letter-spacing: 1px;
+    }
+    .featured-dot {
+      fill: #cb8589;
+      animation: pulse-dot 2.5s infinite ease-in-out;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    @keyframes pulse-dot {
+      0%, 100% { opacity: 0.55; transform: scale(0.9); }
+      50% { opacity: 1; transform: scale(1.3); }
+    }
+    .tag-bg {
+      fill: #161b22;
+      stroke: #30363d;
+      stroke-width: 1;
+      rx: 5;
+    }
+    .tag-text {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      fill: #b37579;
+    }
+  </style>
+
+  <!-- ==================== PROJECT 1: AI Medical Assistant ==================== -->
+  <g class="project-card" transform="translate(8, 4)">
+    <rect width="834" height="118" class="card-box" />
+    <!-- Animated Left Accent Bar -->
+    <rect x="0" y="10" width="3.5" height="98" rx="1.75" fill="url(#bar-grad)" />
+
+    <!-- Icon Box -->
+    <g transform="translate(18, 16)">
+      <rect width="52" height="52" class="icon-box" />
+      <g transform="translate(14, 14)">
+        <path fill="#e09b9f" opacity="0.25" d="M10 2v5h5v4h-5v5H6v-5H1V7h5V2z" />
+        <path fill="none" stroke="#cb8589" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M2 13h3.5l2-6 3.5 12 3-8 1.8 3.5H22" />
+        <circle cx="21" cy="4" r="1.5" fill="#cb8589" />
+      </g>
+    </g>
+
+    <!-- Title & Badge -->
+    <text x="86" y="34" class="project-title">AI Medical Assistant</text>
+    <g transform="translate(714, 18)">
+      <rect width="102" height="22" class="featured-pill" />
+      <circle cx="12" cy="11" r="3" class="featured-dot" filter="url(#pink-glow)" />
+      <text x="22" y="14.5" class="featured-text">AI / HEALTH</text>
+    </g>
+
+    <!-- Description -->
+    <text x="86" y="56" class="project-desc">An intelligent healthcare assistant designed to assist with medical inquiries and preliminary symptom analysis</text>
+    <text x="86" y="73" class="project-desc">using advanced NLP and machine learning models.</text>
+
+    <!-- Tags -->
+    <g transform="translate(86, 85)">
+      <!-- Tag 1 -->
+      <g transform="translate(0, 0)">
+        <rect width="48" height="22" class="tag-bg" /><circle cx="10" cy="11" r="2.5" fill="#cb8589" /><text x="18" y="15" class="tag-text">AI</text>
+      </g>
+      <!-- Tag 2 -->
+      <g transform="translate(56, 0)">
+        <rect width="132" height="22" class="tag-bg" /><circle cx="10" cy="11" r="2.5" fill="#cb8589" /><text x="18" y="15" class="tag-text">Machine Learning</text>
+      </g>
+      <!-- Tag 3 -->
+      <g transform="translate(196, 0)">
+        <rect width="102" height="22" class="tag-bg" /><circle cx="10" cy="11" r="2.5" fill="#cb8589" /><text x="18" y="15" class="tag-text">Medical NLP</text>
+      </g>
+      <!-- Tag 4 -->
+      <g transform="translate(306, 0)">
+        <rect width="88" height="22" class="tag-bg" /><circle cx="10" cy="11" r="2.5" fill="#cb8589" /><text x="18" y="15" class="tag-text">Diagnosis</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- ==================== PROJECT 2: Restaurant Landing Page ==================== -->
+  <g class="project-card" transform="translate(8, 134)">
+    <rect width="834" height="118" class="card-box" />
+    <!-- Animated Left Accent Bar -->
+    <rect x="0" y="10" width="3.5" height="98" rx="1.75" fill="url(#bar-grad)" />
+
+    <!-- Icon Box -->
+    <g transform="translate(18, 16)">
+      <rect width="52" height="52" class="icon-box" />
+      <g transform="translate(14, 14)">
+        <circle cx="12" cy="5" r="1.8" fill="#cb8589" />
+        <path fill="none" stroke="#cb8589" stroke-width="2" stroke-linecap="round" d="M3 15a9 9 0 0118 0H3z" />
+        <line x1="1" y1="18" x2="23" y2="18" stroke="#cb8589" stroke-width="2" stroke-linecap="round" />
+        <path d="M7 11a5 5 0 015-3" stroke="#e09b9f" stroke-width="1.2" stroke-linecap="round" fill="none" />
+      </g>
+    </g>
+
+    <!-- Title & Badge -->
+    <text x="86" y="34" class="project-title">Restaurant Landing Page</text>
+    <g transform="translate(726, 18)">
+      <rect width="90" height="22" class="featured-pill" />
+      <circle cx="12" cy="11" r="3" class="featured-dot" style="animation-delay: 0.8s;" filter="url(#pink-glow)" />
+      <text x="22" y="14.5" class="featured-text">WEB / UI</text>
+    </g>
+
+    <!-- Description -->
+    <text x="86" y="56" class="project-desc">A premium responsive restaurant landing page featuring interactive menus, booking showcases, and staff profiles</text>
+    <text x="86" y="73" class="project-desc">with modern styling and a seamless mobile-first user experience.</text>
+
+    <!-- Tags -->
+    <g transform="translate(86, 85)">
+      <!-- Tag 1 -->
+      <g transform="translate(0, 0)">
+        <rect width="60" height="22" class="tag-bg" /><circle cx="10" cy="11" r="2.5" fill="#cb8589" /><text x="18" y="15" class="tag-text">HTML</text>
+      </g>
+      <!-- Tag 2 -->
+      <g transform="translate(68, 0)">
+        <rect width="54" height="22" class="tag-bg" /><circle cx="10" cy="11" r="2.5" fill="#cb8589" /><text x="18" y="15" class="tag-text">CSS</text>
+      </g>
+      <!-- Tag 3 -->
+      <g transform="translate(130, 0)">
+        <rect width="90" height="22" class="tag-bg" /><circle cx="10" cy="11" r="2.5" fill="#cb8589" /><text x="18" y="15" class="tag-text">JavaScript</text>
+      </g>
+      <!-- Tag 4 -->
+      <g transform="translate(228, 0)">
+        <rect width="138" height="22" class="tag-bg" /><circle cx="10" cy="11" r="2.5" fill="#cb8589" /><text x="18" y="15" class="tag-text">Responsive Design</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- ==================== PROJECT 3: TECH-DESIRE ==================== -->
+  <g class="project-card" transform="translate(8, 264)">
+    <rect width="834" height="118" class="card-box" />
+    <!-- Animated Left Accent Bar -->
+    <rect x="0" y="10" width="3.5" height="98" rx="1.75" fill="url(#bar-grad)" />
+
+    <!-- Icon Box -->
+    <g transform="translate(18, 16)">
+      <rect width="52" height="52" class="icon-box" />
+      <g transform="translate(14, 14)">
+        <path fill="none" stroke="#cb8589" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 6L2 12l5 6m10-12l5 6-5 6" />
+        <path fill="#e09b9f" opacity="0.4" d="M12 3l7 3.5-7 3.5-7-3.5z" />
+        <path fill="none" stroke="#cb8589" stroke-width="1.2" stroke-linecap="round" d="M8 8.5v4c0 1.5 2 2.5 4 2.5s4-1 4-2.5v-4" />
+      </g>
+    </g>
+
+    <!-- Title & Badge -->
+    <text x="86" y="34" class="project-title">TECH-DESIRE</text>
+    <g transform="translate(714, 18)">
+      <rect width="102" height="22" class="featured-pill" />
+      <circle cx="12" cy="11" r="3" class="featured-dot" style="animation-delay: 1.6s;" filter="url(#pink-glow)" />
+      <text x="22" y="14.5" class="featured-text">EDTECH / APP</text>
+    </g>
+
+    <!-- Description -->
+    <text x="86" y="56" class="project-desc">Interactive educational platform for software engineering trainees, offering dynamic study paths,</text>
+    <text x="86" y="73" class="project-desc">hands-on learning modules, and automated quiz validations.</text>
+
+    <!-- Tags -->
+    <g transform="translate(86, 85)">
+      <!-- Tag 1 -->
+      <g transform="translate(0, 0)">
+        <rect width="60" height="22" class="tag-bg" /><circle cx="10" cy="11" r="2.5" fill="#cb8589" /><text x="18" y="15" class="tag-text">HTML</text>
+      </g>
+      <!-- Tag 2 -->
+      <g transform="translate(68, 0)">
+        <rect width="54" height="22" class="tag-bg" /><circle cx="10" cy="11" r="2.5" fill="#cb8589" /><text x="18" y="15" class="tag-text">CSS</text>
+      </g>
+      <!-- Tag 3 -->
+      <g transform="translate(130, 0)">
+        <rect width="90" height="22" class="tag-bg" /><circle cx="10" cy="11" r="2.5" fill="#cb8589" /><text x="18" y="15" class="tag-text">JavaScript</text>
+      </g>
+      <!-- Tag 4 -->
+      <g transform="translate(228, 0)">
+        <rect width="86" height="22" class="tag-bg" /><circle cx="10" cy="11" r="2.5" fill="#cb8589" /><text x="18" y="15" class="tag-text">Bootstrap</text>
+      </g>
+    </g>
+  </g>
+</svg>

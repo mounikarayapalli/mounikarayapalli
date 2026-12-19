@@ -44,19 +44,10 @@
 
 ### 🔸Featured Projects
 
-#### 📌<font color="#cb8589">AI Medical Assistant</font>
-An intelligent healthcare assistant designed to assist with medical inquiries and preliminary symptom analysis using advanced NLP and ML models.  
-*<font color="#b37579">AI</font> · <font color="#b37579">Machine Learning</font> · <font color="#b37579">Medical NLP</font> · <font color="#b37579">Diagnosis</font>*
-<br>
+<div align="center">
+  <img src="art/projects.svg" width="100%" alt="Featured Projects" />
+</div>
 
-#### 📌<font color="#cb8589">Restaurant Landing Page</font>
-A premium responsive restaurant landing page featuring interactive menus, booking showcases, and staff profiles.  
-*<font color="#b37579">HTML</font> · <font color="#b37579">CSS</font> · <font color="#b37579">JavaScript</font> · <font color="#b37579">Responsive Design</font>*
-<br>
-
-#### 📌<font color="#cb8589">TECH-DESIRE</font>
-Interactive educational platform for software engineering trainees, offering dynamic study paths and automated quiz validations.  
-*<font color="#b37579">HTML</font> · <font color="#b37579">CSS</font> · <font color="#b37579">JavaScript</font> · <font color="#b37579">Bootstrap</font>*
 <br>
 
 <div align="center">
