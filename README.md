@@ -36,12 +36,6 @@
 
 <br>
 
-<div align="center">
-  <img src="art/separator.svg" width="100%" />
-</div>
-
-<br>
-
 ### 🔸Featured Projects
 
 <div align="center">
