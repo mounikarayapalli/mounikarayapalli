@@ -1,87 +1,182 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="850" height="380" viewBox="0 0 850 380">
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="474" viewBox="0 0 850 474">
   <defs>
-    <!-- Glow filter -->
-    <filter id="pink-glow" x="-20%" y="-20%" width="140%" height="140%">
-      <feDropShadow dx="0" dy="0" stdDeviation="2.5" flood-color="#cb8589" flood-opacity="0.8" />
-    </filter>
+    <!-- Shifting Gradient for left accent bar -->
+    <linearGradient id="exp-bar-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#cb8589">
+        <animate attributeName="stop-color" values="#cb8589;#b37579;#ffffff;#cb8589" dur="6s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#b37579">
+        <animate attributeName="stop-color" values="#b37579;#ffffff;#cb8589;#b37579" dur="6s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#cb8589">
+        <animate attributeName="stop-color" values="#cb8589;#b37579;#ffffff;#cb8589" dur="6s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
   </defs>
+
   <style>
-    .card-bg {
-      fill: none;
+    .exp-card {
+      transition: all 0.3s ease;
     }
-    .timeline-track {
+    .card-box {
+      fill: #11161d;
       stroke: #21262d;
-      stroke-width: 2.5;
-      stroke-linecap: round;
+      stroke-width: 1;
+      rx: 10;
+      transition: stroke 0.3s ease, fill 0.3s ease;
     }
-    .node-dot {
-      fill: #cb8589;
-      animation: pulse-dot 2s infinite ease-in-out;
-      transform-box: fill-box;
-      transform-origin: center;
+    .exp-card:hover .card-box {
+      stroke: #cb8589;
+      fill: #141923;
     }
-    @keyframes pulse-dot {
-      0%, 100% { transform: scale(1); opacity: 0.6; }
-      50% { transform: scale(1.35); opacity: 1; }
+    .icon-box {
+      fill: #161b22;
+      stroke: #30363d;
+      stroke-width: 1;
+      rx: 10;
     }
-    .job-title {
-      font-family: 'Segoe UI', -apple-system, sans-serif;
-      font-size: 15px;
+    .role-title {
+      font-family: 'Space Mono', 'Segoe UI', monospace;
+      font-size: 16px;
       font-weight: bold;
       fill: #ffffff;
+      transition: fill 0.25s ease;
     }
-    .job-meta {
-      font-family: 'Segoe UI', -apple-system, sans-serif;
-      font-size: 13px;
+    .exp-card:hover .role-title {
       fill: #cb8589;
-      font-weight: 500;
     }
-    .job-desc {
-      font-family: 'Segoe UI', -apple-system, sans-serif;
-      font-size: 12.5px;
-      fill: #8b949e;
+    .company-meta {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-size: 13.5px;
+      font-weight: 600;
+      fill: #cb8589;
+    }
+    .date-pill {
+      fill: #cb8589;
+      fill-opacity: 0.12;
+      stroke: #cb8589;
+      stroke-width: 1;
+      rx: 11;
+    }
+    .date-text {
+      font-family: 'Space Mono', 'Segoe UI', monospace;
+      font-size: 10.5px;
+      font-weight: bold;
+      fill: #cb8589;
+    }
+    .role-desc {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-size: 14px;
+      fill: #a5b0bd;
     }
   </style>
-  
-  <!-- Transparent Background Card -->
-  <rect width="850" height="380" class="card-bg" />
-  
-  <!-- Timeline Track Line -->
-  <line x1="45" y1="35" x2="45" y2="320" class="timeline-track" />
-  
-  <!-- Node 1: AI Trainee -->
-  <circle cx="45" cy="35" r="6" class="node-dot" style="animation-delay: 0s;" filter="url(#pink-glow)" />
-  <g transform="translate(68, 25)">
-    <text x="0" y="10" class="job-title">AI Trainee <tspan fill="#8b949e" font-weight="normal">@ Calibo AI Academy</tspan></text>
-    <text x="0" y="27" class="job-meta">Aug 2026 - Present</text>
-    <text x="0" y="44" class="job-desc">Focusing on developing deep knowledge in AI, Machine Learning, and Large Language Models.</text>
+
+  <!-- ==================== ROLE 1: AI Trainee ==================== -->
+  <g class="exp-card" transform="translate(8, 4)">
+    <rect width="834" height="98" class="card-box" />
+    <rect x="0" y="10" width="3.5" height="78" rx="1.75" fill="url(#exp-bar-grad)" />
+
+    <!-- Icon Box: AI Sparkles -->
+    <g transform="translate(18, 18)">
+      <rect width="50" height="50" class="icon-box" />
+      <g transform="translate(13, 13)">
+        <path fill="#cb8589" d="M11 2l2 5.5L18.5 9.5 13 11.5 11 17 9 11.5 3.5 9.5 9 7.5z" />
+        <path fill="#e09b9f" d="M19 14l1 2.5 2.5 1-2.5 1-1 2.5-1-2.5-2.5-1 2.5-1z" />
+      </g>
+    </g>
+
+    <!-- Header & Date Pill -->
+    <text x="84" y="33" class="role-title">AI Trainee</text>
+    <text x="84" y="53" class="company-meta">Calibo AI Academy</text>
+    <g transform="translate(674, 17)">
+      <rect width="142" height="22" class="date-pill" />
+      <text x="71" y="14.5" text-anchor="middle" class="date-text">Aug 2026 - Present</text>
+    </g>
+
+    <!-- Description -->
+    <text x="84" y="78" class="role-desc">Focusing on developing deep knowledge in AI, Machine Learning, and Large Language Models.</text>
   </g>
-  
-  <!-- Node 2: DevOps Intern -->
-  <circle cx="45" cy="130" r="6" class="node-dot" style="animation-delay: 1.5s;" filter="url(#pink-glow)" />
-  <g transform="translate(68, 120)">
-    <text x="0" y="10" class="job-title">Cloud Infrastructure &amp; DevOps Engineer <tspan fill="#8b949e" font-weight="normal">@ Blackbucks Group</tspan></text>
-    <text x="0" y="27" class="job-meta">May 2026 - Aug 2026 · Remote Internship</text>
-    <text x="0" y="44" class="job-desc">Gained practical experience in cloud infrastructure, Docker, CI/CD pipelines, deployment automation,</text>
-    <text x="0" y="58" class="job-desc">and cloud resource management using OCI.</text>
+
+  <!-- ==================== ROLE 2: Cloud Infrastructure & DevOps Engineer ==================== -->
+  <g class="exp-card" transform="translate(8, 114)">
+    <rect width="834" height="112" class="card-box" />
+    <rect x="0" y="10" width="3.5" height="92" rx="1.75" fill="url(#exp-bar-grad)" />
+
+    <!-- Icon Box: Cloud & Infra -->
+    <g transform="translate(18, 18)">
+      <rect width="50" height="50" class="icon-box" />
+      <g transform="translate(13, 14)">
+        <path fill="none" stroke="#cb8589" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6.5 17h11a4 4 0 00.7-7.9A5.5 5.5 0 007.5 8 3.8 3.8 0 006.5 17z" />
+        <path fill="#e09b9f" opacity="0.35" d="M6.5 17h11a4 4 0 00.7-7.9A5.5 5.5 0 007.5 8 3.8 3.8 0 006.5 17z" />
+      </g>
+    </g>
+
+    <!-- Header & Date Pill -->
+    <text x="84" y="33" class="role-title">Cloud Infrastructure &amp; DevOps Engineer</text>
+    <text x="84" y="53" class="company-meta">Blackbucks Group · Remote Internship</text>
+    <g transform="translate(662, 17)">
+      <rect width="154" height="22" class="date-pill" />
+      <text x="77" y="14.5" text-anchor="middle" class="date-text">May 2026 - Aug 2026</text>
+    </g>
+
+    <!-- Description -->
+    <text x="84" y="76" class="role-desc">Gained practical experience in cloud infrastructure, Docker, CI/CD pipelines, deployment</text>
+    <text x="84" y="95" class="role-desc">automation, and cloud resource management using OCI.</text>
   </g>
-  
-  <!-- Node 3: Java Developer -->
-  <circle cx="45" cy="225" r="6" class="node-dot" style="animation-delay: 3s;" filter="url(#pink-glow)" />
-  <g transform="translate(68, 215)">
-    <text x="0" y="10" class="job-title">Java Full Stack Developer <tspan fill="#8b949e" font-weight="normal">@ AICTE EduSkills</tspan></text>
-    <text x="0" y="27" class="job-meta">Jun 2026 - Jul 2026 · Remote Internship</text>
-    <text x="0" y="44" class="job-desc">Gained practical experience in full-stack development using Java, Spring Boot, Hibernate, MySQL,</text>
-    <text x="0" y="58" class="job-desc">HTML, CSS, JavaScript, and Git.</text>
+
+  <!-- ==================== ROLE 3: Java Full Stack Developer ==================== -->
+  <g class="exp-card" transform="translate(8, 238)">
+    <rect width="834" height="112" class="card-box" />
+    <rect x="0" y="10" width="3.5" height="92" rx="1.75" fill="url(#exp-bar-grad)" />
+
+    <!-- Icon Box: Full Stack Code -->
+    <g transform="translate(18, 18)">
+      <rect width="50" height="50" class="icon-box" />
+      <g transform="translate(13, 13)">
+        <path fill="none" stroke="#cb8589" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 7L2 12l5 5m10-10l5 5-5 5M14 5l-4 14" />
+      </g>
+    </g>
+
+    <!-- Header & Date Pill -->
+    <text x="84" y="33" class="role-title">Java Full Stack Developer</text>
+    <text x="84" y="53" class="company-meta">AICTE EduSkills · Remote Internship</text>
+    <g transform="translate(662, 17)">
+      <rect width="154" height="22" class="date-pill" />
+      <text x="77" y="14.5" text-anchor="middle" class="date-text">Jun 2026 - Jul 2026</text>
+    </g>
+
+    <!-- Description -->
+    <text x="84" y="76" class="role-desc">Gained practical experience in full-stack development using Java, Spring Boot, Hibernate,</text>
+    <text x="84" y="95" class="role-desc">MySQL, HTML, CSS, JavaScript, and Git.</text>
   </g>
-  
-  <!-- Node 4: Web Trainee -->
-  <circle cx="45" cy="320" r="6" class="node-dot" style="animation-delay: 4.5s;" filter="url(#pink-glow)" />
-  <g transform="translate(68, 310)">
-    <text x="0" y="10" class="job-title">Web Development Trainee <tspan fill="#8b949e" font-weight="normal">@ Nice Software &amp; Hardware Institute</tspan></text>
-    <text x="0" y="27" class="job-meta">Nov 2023 - Apr 2024 · On-site Internship</text>
-    <text x="0" y="44" class="job-desc">Worked on responsive web applications using HTML, CSS, JavaScript, and Bootstrap while building</text>
-    <text x="0" y="58" class="job-desc">a strong foundation in frontend development.</text>
+
+  <!-- ==================== ROLE 4: Web Development Trainee ==================== -->
+  <g class="exp-card" transform="translate(8, 362)">
+    <rect width="834" height="112" class="card-box" />
+    <rect x="0" y="10" width="3.5" height="92" rx="1.75" fill="url(#exp-bar-grad)" />
+
+    <!-- Icon Box: Browser / Frontend -->
+    <g transform="translate(18, 18)">
+      <rect width="50" height="50" class="icon-box" />
+      <g transform="translate(13, 13)">
+        <rect x="1" y="3" width="22" height="18" rx="2.5" fill="none" stroke="#cb8589" stroke-width="1.8" />
+        <line x1="1" y1="8.5" x2="23" y2="8.5" stroke="#cb8589" stroke-width="1.5" />
+        <circle cx="5" cy="5.8" r="1" fill="#cb8589" />
+        <circle cx="8.5" cy="5.8" r="1" fill="#e09b9f" />
+        <path fill="none" stroke="#cb8589" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M8 12.5l-2.5 2L8 16.5m8-4l2.5 2-2.5 2" />
+      </g>
+    </g>
+
+    <!-- Header & Date Pill -->
+    <text x="84" y="33" class="role-title">Web Development Trainee</text>
+    <text x="84" y="53" class="company-meta">Nice Software &amp; Hardware Institute · On-site Internship</text>
+    <g transform="translate(662, 17)">
+      <rect width="154" height="22" class="date-pill" />
+      <text x="77" y="14.5" text-anchor="middle" class="date-text">Nov 2023 - Apr 2024</text>
+    </g>
+
+    <!-- Description -->
+    <text x="84" y="76" class="role-desc">Worked on responsive web applications using HTML, CSS, JavaScript, and Bootstrap while</text>
+    <text x="84" y="95" class="role-desc">building a strong foundation in frontend development.</text>
   </g>
-  
 </svg>

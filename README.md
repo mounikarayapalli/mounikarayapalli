@@ -44,12 +44,6 @@
 
 <br>
 
-<div align="center">
-  <img src="art/separator.svg" width="100%" />
-</div>
-
-<br>
-
 ### 🔸Work Experience
 
 <div align="center">
