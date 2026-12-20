@@ -64,16 +64,15 @@
 
 <div align="center">
 
-<!-- Custom styled Stats and Languages to match shirt theme color #cb8589 (we'll work on these later)
-<img src="https://github-readme-stats.vercel.app/api?username=mounikarayapalli&show_icons=true&hide_border=true&hide_title=true&text_color=cb8589&icon_color=b37579&bg_color=00000000&title_color=b37579" width="48%" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mounikarayapalli&layout=compact&hide_border=true&hide_title=true&text_color=cb8589&bg_color=00000000&title_color=b37579" width="35%" alt="Top Languages" />
--->
+<img src="https://github-readme-stats.vercel.app/api?username=mounikarayapalli&show_icons=true&bg_color=0d1117&border_color=30363d&border_radius=12&title_color=cb8589&icon_color=cb8589&text_color=e6edf3&ring_color=cb8589" height="185" alt="GitHub Stats" />&nbsp;&nbsp;<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mounikarayapalli&layout=compact&bg_color=0d1117&border_color=30363d&border_radius=12&title_color=cb8589&text_color=e6edf3" height="185" alt="Top Languages" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=mounikarayapalli&hide_border=false&border=30363d&border_radius=12&background=0d1117&stroke=21262d&ring=cb8589&fire=cb8589&currStreakLabel=cb8589&sideLabels=e6edf3&currStreakNum=ffffff&sideNums=cb8589&dates=8b949e" width="72%" alt="GitHub Streak" />
+<br><br>
 
-<!-- Contribution Activity Graph (we'll work on these later)
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mounikarayapalli&theme=react-dark&hide_border=true&bg_color=00000000&color=b37579&line=cb8589&point=b37579&area=true&area_color=cb8589" width="90%" alt="Contribution Activity Graph" />
--->
+<img src="https://streak-stats.demolab.com/?user=mounikarayapalli&hide_border=false&border=30363d&border_radius=12&background=0d1117&stroke=21262d&ring=cb8589&fire=cb8589&currStreakLabel=cb8589&sideLabels=e6edf3&currStreakNum=ffffff&sideNums=cb8589&dates=8b949e" width="72%" alt="GitHub Streak" />
+
+<br><br>
+
+<img src="https://ghchart.rshah.org/cb8589/mounikarayapalli" width="88%" alt="GitHub Contribution Chart" />
 
 </div>
 
